@@ -182,10 +182,10 @@ export const products: Product[] = [
     name: 'Formal Dress Shirt',
     price: 49.99,
     originalPrice: 69.99,
-    image: 'https://images.unsplash.com/photo-1594938291221-94f18c8c1ec4?w=800&h=800&fit=crop',
+    image: 'https://images.unsplash.com/photo-1603252109612-24fa03d145c8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     images: [
-      'https://images.unsplash.com/photo-1594938291221-94f18c8c1ec4?w=800&h=800&fit=crop',
-      'https://images.unsplash.com/photo-1622445275577-0a12a1af711b?w=800&h=800&fit=crop',
+      'https://images.unsplash.com/photo-1603252109612-24fa03d145c8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+      'https://images.unsplash.com/photo-1603252109612-24fa03d145c8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
     ],
     description: 'Crisp formal dress shirt made from premium cotton. Perfect for business and formal occasions. Wrinkle-resistant fabric.',
     category: 'clothing',

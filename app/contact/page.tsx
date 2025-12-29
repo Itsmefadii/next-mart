@@ -271,8 +271,7 @@ export default function ContactPage() {
                           d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
                         />
                       </svg>
-                      <p>Google Maps Embed</p>
-                      <p className="text-sm">(Replace with actual embed code)</p>
+                      <p>Google Maps</p>
                     </div>
                   </div>
                 </div>
